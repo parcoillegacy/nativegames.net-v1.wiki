@@ -1,6 +1,16 @@
 The Curent Domains For Nativegames is
+
+
 * [coolgames1.vercel.app](https://coolgames1.vercel.app)
 * [coolgames2.vercel.app](https://coolgames2.vercel.app)
 * [coolgames3.vercel.app](https://coolgames3.vercel.app)
 * [840p.ml](https://840p.ml)
 * [nativegames.net](https://nativegames.net)
+
+***
+
+Legacy Domains (Out of date)
+
+[old.undifined.tk](http://old.undifined.tk/)
+
+***
