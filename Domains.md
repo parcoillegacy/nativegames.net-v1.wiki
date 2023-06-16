@@ -1,6 +1,7 @@
 The Curent Domains For Nativegames is
 
 
+* [coolgames.vercel.app](https://coolgames.vercel.app)
 * [coolgames1.vercel.app](https://coolgames1.vercel.app)
 * [coolgames2.vercel.app](https://coolgames2.vercel.app)
 * [coolgames3.vercel.app](https://coolgames3.vercel.app)
