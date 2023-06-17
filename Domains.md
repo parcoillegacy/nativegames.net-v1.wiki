@@ -10,6 +10,7 @@ The Curent Domains For Nativegames is
 * [840p.ml](https://840p.ml)
 * [nativegames.net](https://nativegames.net)
 * [undifined.tk](undifined.tk)
+* [https://sites.google.com/view/bingforschools](https://sites.google.com/view/bingforschools)
 ***
 
 Legacy Domains (Out of date)
