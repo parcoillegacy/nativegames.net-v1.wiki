@@ -11,6 +11,7 @@ The Curent Domains For Nativegames is
 * [nativegames.net](https://nativegames.net)
 * [undifined.tk](undifined.tk)
 * [https://sites.google.com/view/bingforschools](https://sites.google.com/view/bingforschools)
+* [https://nativegms.netlify.app](https://nativegms.netlify.app)
 ***
 
 Legacy Domains (Out of date)
